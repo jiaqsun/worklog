@@ -1,0 +1,229 @@
+[aiter] import [module_aiter_core] under /sgl-workspace/aiter/aiter/jit/module_aiter_core.so
+Not exist tuned file: /home/jiaqsun/worklog/txyun/results/a8w8_blockscale_bpreshuffle_tuned_gemm.csv
+       gfx  cu_num     M      N     K
+0   gfx950     256     1  65536  1536
+1   gfx950     256     2  65536  1536
+2   gfx950     256     3  65536  1536
+3   gfx950     256     4  65536  1536
+4   gfx950     256     5  65536  1536
+5   gfx950     256     6  65536  1536
+6   gfx950     256     7  65536  1536
+7   gfx950     256     8  65536  1536
+8   gfx950     256    10  65536  1536
+9   gfx950     256    12  65536  1536
+10  gfx950     256    14  65536  1536
+11  gfx950     256    16  65536  1536
+12  gfx950     256    18  65536  1536
+13  gfx950     256    20  65536  1536
+14  gfx950     256    22  65536  1536
+15  gfx950     256    24  65536  1536
+16  gfx950     256    26  65536  1536
+17  gfx950     256    28  65536  1536
+18  gfx950     256    30  65536  1536
+19  gfx950     256    32  65536  1536
+20  gfx950     256    40  65536  1536
+21  gfx950     256    44  65536  1536
+22  gfx950     256    48  65536  1536
+23  gfx950     256    52  65536  1536
+24  gfx950     256    56  65536  1536
+25  gfx950     256    60  65536  1536
+26  gfx950     256    64  65536  1536
+27  gfx950     256    72  65536  1536
+28  gfx950     256    80  65536  1536
+29  gfx950     256    88  65536  1536
+30  gfx950     256    96  65536  1536
+31  gfx950     256   104  65536  1536
+32  gfx950     256   112  65536  1536
+33  gfx950     256   120  65536  1536
+34  gfx950     256   128  65536  1536
+35  gfx950     256   160  65536  1536
+36  gfx950     256   176  65536  1536
+37  gfx950     256   192  65536  1536
+38  gfx950     256   208  65536  1536
+39  gfx950     256   224  65536  1536
+40  gfx950     256   240  65536  1536
+41  gfx950     256   256  65536  1536
+42  gfx950     256   288  65536  1536
+43  gfx950     256   320  65536  1536
+44  gfx950     256   352  65536  1536
+45  gfx950     256   384  65536  1536
+46  gfx950     256   416  65536  1536
+47  gfx950     256   448  65536  1536
+48  gfx950     256   480  65536  1536
+49  gfx950     256   512  65536  1536
+50  gfx950     256  2048  65536  1536
+51  gfx950     256  3996  65536  1536
+52  gfx950     256  4096  65536  1536
+Distributing 3021 task groups across 8 GPUs
+[aiter] import [module_aiter_core] under /sgl-workspace/aiter/aiter/jit/module_aiter_core.so
+[aiter] import [module_aiter_core] under /sgl-workspace/aiter/aiter/jit/module_aiter_core.so
+[aiter] import [module_aiter_core] under /sgl-workspace/aiter/aiter/jit/module_aiter_core.so
+[aiter] import [module_aiter_core] under /sgl-workspace/aiter/aiter/jit/module_aiter_core.so
+[aiter] import [module_aiter_core] under /sgl-workspace/aiter/aiter/jit/module_aiter_core.so
+[aiter] import [module_aiter_core] under /sgl-workspace/aiter/aiter/jit/module_aiter_core.so
+[aiter] import [module_aiter_core] under /sgl-workspace/aiter/aiter/jit/module_aiter_core.so
+[aiter] import [module_aiter_core] under /sgl-workspace/aiter/aiter/jit/module_aiter_core.so
+[aiter] [pid=225664 pname=SpawnPoolWorker-2] start build [module_gemm_a8w8_blockscale_bpreshuffle_tune] under /sgl-workspace/aiter/aiter/jit/build/module_gemm_a8w8_blockscale_bpreshuffle_tune
+[aiter] [pid=225666 pname=SpawnPoolWorker-4] waiting for baton release at /sgl-workspace/aiter/aiter/jit/build/lock_module_gemm_a8w8_blockscale_bpreshuffle_tune
+[aiter] [pid=225668 pname=SpawnPoolWorker-6] waiting for baton release at /sgl-workspace/aiter/aiter/jit/build/lock_module_gemm_a8w8_blockscale_bpreshuffle_tune
+[aiter] [pid=225665 pname=SpawnPoolWorker-3] waiting for baton release at /sgl-workspace/aiter/aiter/jit/build/lock_module_gemm_a8w8_blockscale_bpreshuffle_tune
+[aiter] [pid=225670 pname=SpawnPoolWorker-8] waiting for baton release at /sgl-workspace/aiter/aiter/jit/build/lock_module_gemm_a8w8_blockscale_bpreshuffle_tune
+[aiter] [pid=225667 pname=SpawnPoolWorker-5] waiting for baton release at /sgl-workspace/aiter/aiter/jit/build/lock_module_gemm_a8w8_blockscale_bpreshuffle_tune
+[aiter] [pid=225669 pname=SpawnPoolWorker-7] waiting for baton release at /sgl-workspace/aiter/aiter/jit/build/lock_module_gemm_a8w8_blockscale_bpreshuffle_tune
+[aiter] [pid=225663 pname=SpawnPoolWorker-1] waiting for baton release at /sgl-workspace/aiter/aiter/jit/build/lock_module_gemm_a8w8_blockscale_bpreshuffle_tune
+[aiter] Current hipcc not support: -mllvm -amdgpu-coerce-illegal-types=1, skip it.
+[aiter] [pid=225664 pname=SpawnPoolWorker-2] [32mfinish build [module_gemm_a8w8_blockscale_bpreshuffle_tune], cost 70.3s [0m
+[aiter] import [module_gemm_a8w8_blockscale_bpreshuffle_tune] under /sgl-workspace/aiter/aiter/jit/module_gemm_a8w8_blockscale_bpreshuffle_tune.so
+[W623 13:36:32.524125443 collection.cpp:1133] Warning: ROCTracer produced duplicate flow start: 17 (function operator())
+[aiter] import [module_gemm_a8w8_blockscale_bpreshuffle_tune] under /sgl-workspace/aiter/aiter/jit/module_gemm_a8w8_blockscale_bpreshuffle_tune.so
+[aiter] import [module_gemm_a8w8_blockscale_bpreshuffle_tune] under /sgl-workspace/aiter/aiter/jit/module_gemm_a8w8_blockscale_bpreshuffle_tune.so
+[aiter] import [module_gemm_a8w8_blockscale_bpreshuffle_tune] under /sgl-workspace/aiter/aiter/jit/module_gemm_a8w8_blockscale_bpreshuffle_tune.so
+[aiter] import [module_gemm_a8w8_blockscale_bpreshuffle_tune] under /sgl-workspace/aiter/aiter/jit/module_gemm_a8w8_blockscale_bpreshuffle_tune.so
+[aiter] import [module_gemm_a8w8_blockscale_bpreshuffle_tune] under /sgl-workspace/aiter/aiter/jit/module_gemm_a8w8_blockscale_bpreshuffle_tune.so
+[W623 13:36:32.687919941 collection.cpp:1133] Warning: ROCTracer produced duplicate flow start: 17 (function operator())
+[W623 13:36:32.692034516 collection.cpp:1133] Warning: ROCTracer produced duplicate flow start: 17 (function operator())
+[W623 13:36:32.692810454 collection.cpp:1133] Warning: ROCTracer produced duplicate flow start: 17 (function operator())
+[W623 13:36:32.692959530 collection.cpp:1133] Warning: ROCTracer produced duplicate flow start: 17 (function operator())
+[aiter] import [module_gemm_a8w8_blockscale_bpreshuffle_tune] under /sgl-workspace/aiter/aiter/jit/module_gemm_a8w8_blockscale_bpreshuffle_tune.so
+[W623 13:36:32.700640145 collection.cpp:1133] Warning: ROCTracer produced duplicate flow start: 17 (function operator())
+[aiter] import [module_gemm_a8w8_blockscale_bpreshuffle_tune] under /sgl-workspace/aiter/aiter/jit/module_gemm_a8w8_blockscale_bpreshuffle_tune.so
+[W623 13:36:32.716078913 collection.cpp:1133] Warning: ROCTracer produced duplicate flow start: 17 (function operator())
+[W623 13:36:32.723514060 collection.cpp:1133] Warning: ROCTracer produced duplicate flow start: 17 (function operator())
+[aiter] [pid=225666 pname=SpawnPoolWorker-4] start build [module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune] under /sgl-workspace/aiter/aiter/jit/build/module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune
+[aiter] [pid=225668 pname=SpawnPoolWorker-6] waiting for baton release at /sgl-workspace/aiter/aiter/jit/build/lock_module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune
+[aiter] [pid=225665 pname=SpawnPoolWorker-3] waiting for baton release at /sgl-workspace/aiter/aiter/jit/build/lock_module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune
+[aiter] [pid=225670 pname=SpawnPoolWorker-8] waiting for baton release at /sgl-workspace/aiter/aiter/jit/build/lock_module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune
+[aiter] [pid=225667 pname=SpawnPoolWorker-5] waiting for baton release at /sgl-workspace/aiter/aiter/jit/build/lock_module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune
+[aiter] [pid=225669 pname=SpawnPoolWorker-7] waiting for baton release at /sgl-workspace/aiter/aiter/jit/build/lock_module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune
+[aiter] [pid=225663 pname=SpawnPoolWorker-1] waiting for baton release at /sgl-workspace/aiter/aiter/jit/build/lock_module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune
+[aiter] [pid=225664 pname=SpawnPoolWorker-2] waiting for baton release at /sgl-workspace/aiter/aiter/jit/build/lock_module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune
+[aiter] Current hipcc not support: -mllvm -amdgpu-coerce-illegal-types=1, skip it.
+[aiter] [pid=225666 pname=SpawnPoolWorker-4] [32mfinish build [module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune], cost 168.9s [0m
+[aiter] import [module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune] under /sgl-workspace/aiter/aiter/jit/module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune.so
+[aiter] import [module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune] under /sgl-workspace/aiter/aiter/jit/module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune.so
+[aiter] import [module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune] under /sgl-workspace/aiter/aiter/jit/module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune.so
+[aiter] import [module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune] under /sgl-workspace/aiter/aiter/jit/module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune.so
+[aiter] import [module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune] under /sgl-workspace/aiter/aiter/jit/module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune.so
+[aiter] import [module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune] under /sgl-workspace/aiter/aiter/jit/module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune.so
+[aiter] import [module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune] under /sgl-workspace/aiter/aiter/jit/module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune.so
+[aiter] import [module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune] under /sgl-workspace/aiter/aiter/jit/module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune.so
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_32x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_32x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_48x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_48x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_64x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_64x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_80x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_80x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_96x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_96x128.co
+[aiter] LoadKernel: _ZN5aiter43fp8gemm_bf16_blockscale_BpreShuffle_128x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_128x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_32x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_32x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_48x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_48x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_64x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_64x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_80x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_80x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_96x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_96x128.co
+[aiter] LoadKernel: _ZN5aiter43fp8gemm_bf16_blockscale_BpreShuffle_128x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_128x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_32x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_32x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_48x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_48x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_80x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_80x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_96x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_96x128.co
+[aiter] LoadKernel: _ZN5aiter43fp8gemm_bf16_blockscale_BpreShuffle_128x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_128x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_32x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_32x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_64x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_64x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_80x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_80x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_96x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_96x128.co
+[aiter] LoadKernel: _ZN5aiter43fp8gemm_bf16_blockscale_BpreShuffle_128x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_128x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_32x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_32x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_48x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_48x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_64x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_64x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_80x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_80x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_96x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_96x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_48x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_48x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_32x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_32x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_48x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_48x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_64x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_64x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_96x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_96x128.co
+[aiter] LoadKernel: _ZN5aiter43fp8gemm_bf16_blockscale_BpreShuffle_128x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_128x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_80x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_80x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_48x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_48x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_64x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_64x128.co
+[aiter] LoadKernel: _ZN5aiter43fp8gemm_bf16_blockscale_BpreShuffle_128x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_128x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_64x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_64x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_48x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_48x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_96x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_96x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_96x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_96x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_64x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_64x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_32x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_32x128.co
+[aiter] LoadKernel: _ZN5aiter43fp8gemm_bf16_blockscale_BpreShuffle_128x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_128x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_80x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_80x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_80x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_80x128.co
+[aiter] LoadKernel: _ZN5aiter43fp8gemm_bf16_blockscale_BpreShuffle_128x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_128x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_32x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_32x128.co
+/sgl-workspace/aiter/aiter/utility/base_tuner.py:1567: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  self.success = pd.concat(
+/sgl-workspace/aiter/aiter/utility/base_tuner.py:1583: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  resultdf = pd.concat([old_df, update_tunedf], ignore_index=True)
+[aiter] processed 1 batches of 1, Processing Status ====> 100.0% tuned in GemmA8W8BlockScaleTuner
+[aiter] ============= Tuning results Summary: ==============
+/sgl-workspace/aiter/aiter/utility/base_tuner.py:506: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  tunedf = pd.concat([self.success, self.failed])
+[aiter] Tuning Finished. tune 53 shapes, total tuning time is 285.6485 seconds
+[aiter] Successfully tuned shapes:
+Waiting for 3021 tasks to complete (no timeout limit)...
+Not exist tuned file: /home/jiaqsun/worklog/txyun/results/a8w8_blockscale_bpreshuffle_tuned_gemm.csv
+       gfx cu_num     M  ...   tflops       bw errRatio
+0   gfx950    256     1  ...    11.17  5591.08   0.0000
+1   gfx950    256     2  ...    22.60  5664.25   0.0000
+2   gfx950    256     3  ...    33.80  5656.02   0.0000
+3   gfx950    256     4  ...    45.03  5658.24   0.0000
+4   gfx950    256     5  ...    56.14  5650.59   0.0000
+5   gfx950    256     6  ...    67.35  5657.19   0.0000
+6   gfx950    256     7  ...    78.14  5632.65   0.0000
+7   gfx950    256     8  ...    89.12  5628.95   0.0000
+8   gfx950    256    10  ...   110.55  5600.37   0.0000
+9   gfx950    256    12  ...   132.66  5615.08   0.0000
+10  gfx950    256    14  ...   153.19  5571.97   0.0000
+11  gfx950    256    16  ...   173.96  5550.97   0.0000
+12  gfx950    256    18  ...   187.81  5340.77   0.0000
+13  gfx950    256    20  ...   208.59  5352.25   0.0000
+14  gfx950    256    22  ...   224.65  5253.58   0.0123
+15  gfx950    256    24  ...   245.06  5266.90   0.0000
+16  gfx950    256    26  ...   260.89  5189.00   0.0188
+17  gfx950    256    28  ...   276.31  5116.06   0.0000
+18  gfx950    256    30  ...   298.36  5169.17   0.0000
+19  gfx950    256    32  ...   328.67  5351.89   0.0000
+20  gfx950    256    40  ...   348.16  4581.31   0.0000
+21  gfx950    256    44  ...   374.68  4504.57   0.0000
+22  gfx950    256    48  ...   406.62  4503.49   0.0000
+23  gfx950    256    52  ...   439.81  4518.64   0.0000
+24  gfx950    256    56  ...   464.64  4454.59   0.0000
+25  gfx950    256    60  ...   498.49  4482.38   0.0000
+26  gfx950    256    64  ...   536.36  4543.59   0.0000
+27  gfx950    256    72  ...   543.28  4130.59   0.0000
+28  gfx950    256    80  ...   577.16  3987.44   0.0000
+29  gfx950    256    88  ...   620.91  3936.87   0.0000
+30  gfx950    256    96  ...   662.79  3888.59   0.0000
+31  gfx950    256   104  ...   663.07  3624.58   0.0000
+32  gfx950    256   112  ...   705.42  3613.84   0.0000
+33  gfx950    256   120  ...   738.09  3561.54   0.0000
+34  gfx950    256   128  ...   824.92  3765.68   0.0000
+35  gfx950    256   160  ...   852.08  3223.99   0.0000
+36  gfx950    256   176  ...   917.67  3211.45   0.0000
+37  gfx950    256   192  ...  1004.13  3276.31   0.0000
+38  gfx950    256   208  ...   804.07  2462.48   0.0000
+39  gfx950    256   224  ...   851.95  2462.83   0.0000
+40  gfx950    256   240  ...   911.71  2499.91   0.0000
+41  gfx950    256   256  ...  1047.11  2734.83   0.0000
+42  gfx950    256   288  ...   876.71  2099.54   0.0000
+43  gfx950    256   320  ...   988.08  2194.70   0.0000
+44  gfx950    256   352  ...  1044.05  2170.70   0.0000
+45  gfx950    256   384  ...  1132.17  2219.91   0.0000
+46  gfx950    256   416  ...   910.40  1693.89   0.0000
+47  gfx950    256   448  ...  1159.75  2058.26   0.0000
+48  gfx950    256   480  ...  1009.88  1717.14   0.0000
+49  gfx950    256   512  ...  1197.48  1958.15   0.0000
+50  gfx950    256  2048  ...  1211.30  1093.57   0.0000
+51  gfx950    256  3996  ...  1234.76   967.80   0.0000
+52  gfx950    256  4096  ...  1271.13   992.42   0.0000
+
+[53 rows x 13 columns]
+[aiter] Failed shapes:
+Empty DataFrame
+Columns: [gfx, cu_num, M, N, K, libtype, kernelId, splitK, us, kernelName, tflops, bw, errRatio]
+Index: []

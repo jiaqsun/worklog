@@ -1,0 +1,344 @@
+[aiter] import [module_aiter_core] under /sgl-workspace/aiter/aiter/jit/module_aiter_core.so
+Not exist tuned file: /tmp/compare_tuned_out.csv
+       gfx  cu_num     M      N     K
+0   gfx950     256     1  65536  1536
+1   gfx950     256     2  65536  1536
+2   gfx950     256     3  65536  1536
+3   gfx950     256     4  65536  1536
+4   gfx950     256     5  65536  1536
+5   gfx950     256     6  65536  1536
+6   gfx950     256     7  65536  1536
+7   gfx950     256     8  65536  1536
+8   gfx950     256    10  65536  1536
+9   gfx950     256    12  65536  1536
+10  gfx950     256    14  65536  1536
+11  gfx950     256    16  65536  1536
+12  gfx950     256    18  65536  1536
+13  gfx950     256    20  65536  1536
+14  gfx950     256    22  65536  1536
+15  gfx950     256    24  65536  1536
+16  gfx950     256    26  65536  1536
+17  gfx950     256    28  65536  1536
+18  gfx950     256    30  65536  1536
+19  gfx950     256    32  65536  1536
+20  gfx950     256    40  65536  1536
+21  gfx950     256    44  65536  1536
+22  gfx950     256    48  65536  1536
+23  gfx950     256    52  65536  1536
+24  gfx950     256    56  65536  1536
+25  gfx950     256    60  65536  1536
+26  gfx950     256    64  65536  1536
+27  gfx950     256    72  65536  1536
+28  gfx950     256    80  65536  1536
+29  gfx950     256    88  65536  1536
+30  gfx950     256    96  65536  1536
+31  gfx950     256   104  65536  1536
+32  gfx950     256   112  65536  1536
+33  gfx950     256   120  65536  1536
+34  gfx950     256   128  65536  1536
+35  gfx950     256   160  65536  1536
+36  gfx950     256   176  65536  1536
+37  gfx950     256   192  65536  1536
+38  gfx950     256   208  65536  1536
+39  gfx950     256   224  65536  1536
+40  gfx950     256   240  65536  1536
+41  gfx950     256   256  65536  1536
+42  gfx950     256   288  65536  1536
+43  gfx950     256   320  65536  1536
+44  gfx950     256   352  65536  1536
+45  gfx950     256   384  65536  1536
+46  gfx950     256   416  65536  1536
+47  gfx950     256   448  65536  1536
+48  gfx950     256   480  65536  1536
+49  gfx950     256   512  65536  1536
+50  gfx950     256  2048  65536  1536
+51  gfx950     256  3996  65536  1536
+52  gfx950     256  4096  65536  1536
+Compare results will be written to /tmp/aiter_compare/compare_tuned_out.229628.compare.txt
+Compare candidate CSV will be written to /tmp/aiter_compare/compare_tuned_out.229628.candidate.csv
+=== Running pre-tune benchmark (batch 1/1) ===
+[aiter] merge tuned file under model_configs/ and configs/ /sgl-workspace/aiter/aiter/configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv:/sgl-workspace/aiter/aiter/configs/model_configs/dsv4_a8w8_blockscale_bpreshuffle_tuned_gemm.csv:/sgl-workspace/aiter/aiter/configs/model_configs/a8w8_blockscale_bpreshuffle_tuned_gemm_dsv3.csv:/sgl-workspace/aiter/aiter/configs/model_configs/a8w8_blockscale_bpreshuffle_tuned_gemm_qwen3.5_397b.csv:/sgl-workspace/aiter/aiter/configs/model_configs/glm5_a8w8_blockscale_bpreshuffle_tuned_gemm.csv:/sgl-workspace/aiter/aiter/configs/model_configs/a8w8_blockscale_bpreshuffle_tuned_gemm_qwen3_235b.csv
+[aiter] shape is M:1, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] import [module_gemm_a8w8_blockscale_bpreshuffle] under /sgl-workspace/aiter/aiter/jit/module_gemm_a8w8_blockscale_bpreshuffle.so
+[W623 15:22:40.421984249 collection.cpp:1133] Warning: ROCTracer produced duplicate flow start: 17 (function operator())
+[aiter] run_config (1, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] shape is M:2, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (2, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] shape is M:3, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (3, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] shape is M:4, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (4, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] shape is M:5, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (5, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] shape is M:6, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (6, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] shape is M:7, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (7, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] shape is M:8, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (8, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] shape is M:10, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (10, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] shape is M:12, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (12, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] shape is M:14, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (14, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] shape is M:16, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (16, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] shape is M:18, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (18, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.435546875, delta details: 0.0% (219 of 1179648) elements
+[aiter] shape is M:20, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (20, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.37890625, delta details: 0.0% (478 of 1310720) elements
+[aiter] shape is M:22, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (22, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.33984375, delta details: 0.0% (604 of 1441792) elements
+[aiter] shape is M:24, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (24, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.33203125, delta details: 0.1% (845 of 1572864) elements
+[aiter] shape is M:26, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (26, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.3359375, delta details: 0.1% (971 of 1703936) elements
+[aiter] shape is M:28, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (28, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.421875, delta details: 0.1% (1234 of 1835008) elements
+[aiter] shape is M:30, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (30, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.54296875, delta details: 0.1% (1331 of 1966080) elements
+[aiter] shape is M:32, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (32, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.359375, delta details: 0.1% (1752 of 2097152) elements
+[aiter] shape is M:40, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (40, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.349609375, delta details: 0.1% (1916 of 2621440) elements
+[aiter] shape is M:44, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (44, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.42578125, delta details: 0.1% (2210 of 2883584) elements
+[aiter] shape is M:48, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (48, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.3671875, delta details: 0.1% (2626 of 3145728) elements
+[aiter] shape is M:52, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (52, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.546875, delta details: 0.5% (17077 of 3407872) elements
+[aiter] shape is M:56, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (56, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.53125, delta details: 0.9% (31332 of 3670016) elements
+[aiter] shape is M:60, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (60, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.5390625, delta details: 1.2% (46609 of 3932160) elements
+[aiter] shape is M:64, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (64, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.55078125, delta details: 1.4% (60018 of 4194304) elements
+[aiter] shape is M:72, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (72, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.546875, delta details: 1.2% (57291 of 4718592) elements
+[aiter] shape is M:80, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (80, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.5859375, delta details: 1.1% (57011 of 5242880) elements
+[aiter] shape is M:88, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (88, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.5078125, delta details: 1.0% (59115 of 5767168) elements
+[aiter] shape is M:96, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (96, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.5625, delta details: 0.9% (59254 of 6291456) elements
+[aiter] shape is M:104, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (104, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.6328125, delta details: 0.9% (58647 of 6815744) elements
+[aiter] shape is M:112, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (112, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.5625, delta details: 0.8% (59015 of 7340032) elements
+[aiter] shape is M:120, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (120, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.640625, delta details: 1.0% (81404 of 7864320) elements
+[aiter] shape is M:128, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (128, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.578125, delta details: 1.2% (104830 of 8388608) elements
+[aiter] shape is M:160, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (160, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.640625, delta details: 1.0% (100960 of 10485760) elements
+[aiter] shape is M:176, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (176, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.56640625, delta details: 0.9% (102333 of 11534336) elements
+[aiter] shape is M:192, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (192, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.5625, delta details: 1.2% (146043 of 12582912) elements
+[aiter] shape is M:208, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (208, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.609375, delta details: 1.0% (141072 of 13631488) elements
+[aiter] shape is M:224, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (224, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.5859375, delta details: 1.0% (143099 of 14680064) elements
+[aiter] shape is M:240, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (240, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.5625, delta details: 0.9% (142635 of 15728640) elements
+[aiter] shape is M:256, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (256, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.6015625, delta details: 1.2% (193458 of 16777216) elements
+[aiter] shape is M:288, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (288, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.6640625, delta details: 1.0% (187614 of 18874368) elements
+[aiter] shape is M:320, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (320, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.5703125, delta details: 1.2% (246283 of 20971520) elements
+[aiter] shape is M:352, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (352, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.60546875, delta details: 1.0% (233181 of 23068672) elements
+[aiter] shape is M:384, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (384, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.59375, delta details: 1.2% (290279 of 25165824) elements
+[aiter] shape is M:416, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (416, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.62109375, delta details: 1.0% (274064 of 27262976) elements
+[aiter] shape is M:448, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (448, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.5625, delta details: 1.1% (332270 of 29360128) elements
+[aiter] shape is M:480, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (480, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.6796875, delta details: 1.0% (305064 of 31457280) elements
+[aiter] shape is M:512, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (512, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.62109375, delta details: 1.2% (386461 of 33554432) elements
+[aiter] shape is M:2048, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (2048, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.62109375, delta details: 1.1% (1493497 of 134217728) elements
+[aiter] shape is M:3996, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (3996, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.68359375, delta details: 1.0% (2660276 of 261881856) elements
+[aiter] shape is M:4096, N:65536, K:1536, not found tuned config in /tmp/aiter_configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv, will use default config!
+[aiter] run_config (4096, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.77734375, delta details: 1.1% (3007584 of 268435456) elements
+Distributing 3021 task groups across 8 GPUs
+[aiter] import [module_aiter_core] under /sgl-workspace/aiter/aiter/jit/module_aiter_core.so
+[aiter] import [module_aiter_core] under /sgl-workspace/aiter/aiter/jit/module_aiter_core.so
+[aiter] import [module_aiter_core] under /sgl-workspace/aiter/aiter/jit/module_aiter_core.so
+[aiter] import [module_aiter_core] under /sgl-workspace/aiter/aiter/jit/module_aiter_core.so
+[aiter] import [module_aiter_core] under /sgl-workspace/aiter/aiter/jit/module_aiter_core.so
+[aiter] import [module_aiter_core] under /sgl-workspace/aiter/aiter/jit/module_aiter_core.so
+[aiter] import [module_aiter_core] under /sgl-workspace/aiter/aiter/jit/module_aiter_core.so
+[aiter] import [module_aiter_core] under /sgl-workspace/aiter/aiter/jit/module_aiter_core.so
+[aiter] import [module_gemm_a8w8_blockscale_bpreshuffle_tune] under /sgl-workspace/aiter/aiter/jit/module_gemm_a8w8_blockscale_bpreshuffle_tune.so
+[aiter] import [module_gemm_a8w8_blockscale_bpreshuffle_tune] under /sgl-workspace/aiter/aiter/jit/module_gemm_a8w8_blockscale_bpreshuffle_tune.so
+[aiter] import [module_gemm_a8w8_blockscale_bpreshuffle_tune] under /sgl-workspace/aiter/aiter/jit/module_gemm_a8w8_blockscale_bpreshuffle_tune.so
+[aiter] import [module_gemm_a8w8_blockscale_bpreshuffle_tune] under /sgl-workspace/aiter/aiter/jit/module_gemm_a8w8_blockscale_bpreshuffle_tune.so
+[aiter] import [module_gemm_a8w8_blockscale_bpreshuffle_tune] under /sgl-workspace/aiter/aiter/jit/module_gemm_a8w8_blockscale_bpreshuffle_tune.so
+[aiter] import [module_gemm_a8w8_blockscale_bpreshuffle_tune] under /sgl-workspace/aiter/aiter/jit/module_gemm_a8w8_blockscale_bpreshuffle_tune.so
+[aiter] import [module_gemm_a8w8_blockscale_bpreshuffle_tune] under /sgl-workspace/aiter/aiter/jit/module_gemm_a8w8_blockscale_bpreshuffle_tune.so
+[aiter] import [module_gemm_a8w8_blockscale_bpreshuffle_tune] under /sgl-workspace/aiter/aiter/jit/module_gemm_a8w8_blockscale_bpreshuffle_tune.so
+[W623 15:23:01.364353180 collection.cpp:1133] Warning: ROCTracer produced duplicate flow start: 17 (function operator())
+[W623 15:23:01.372193663 collection.cpp:1133] Warning: ROCTracer produced duplicate flow start: 17 (function operator())
+[W623 15:23:01.381290775 collection.cpp:1133] Warning: ROCTracer produced duplicate flow start: 17 (function operator())
+[W623 15:23:01.384019281 collection.cpp:1133] Warning: ROCTracer produced duplicate flow start: 17 (function operator())
+[W623 15:23:01.389717285 collection.cpp:1133] Warning: ROCTracer produced duplicate flow start: 17 (function operator())
+[W623 15:23:01.413096266 collection.cpp:1133] Warning: ROCTracer produced duplicate flow start: 17 (function operator())
+[W623 15:23:01.424707960 collection.cpp:1133] Warning: ROCTracer produced duplicate flow start: 17 (function operator())
+[W623 15:23:01.425902524 collection.cpp:1133] Warning: ROCTracer produced duplicate flow start: 17 (function operator())
+[aiter] import [module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune] under /sgl-workspace/aiter/aiter/jit/module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune.so
+[aiter] import [module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune] under /sgl-workspace/aiter/aiter/jit/module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune.so
+[aiter] import [module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune] under /sgl-workspace/aiter/aiter/jit/module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune.so
+[aiter] import [module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune] under /sgl-workspace/aiter/aiter/jit/module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune.so
+[aiter] import [module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune] under /sgl-workspace/aiter/aiter/jit/module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune.so
+[aiter] import [module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune] under /sgl-workspace/aiter/aiter/jit/module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune.so
+[aiter] import [module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune] under /sgl-workspace/aiter/aiter/jit/module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune.so
+[aiter] import [module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune] under /sgl-workspace/aiter/aiter/jit/module_gemm_a8w8_blockscale_bpreshuffle_cktile_tune.so
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_32x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_32x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_48x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_48x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_64x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_64x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_80x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_80x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_96x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_96x128.co
+[aiter] LoadKernel: _ZN5aiter43fp8gemm_bf16_blockscale_BpreShuffle_128x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_128x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_32x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_32x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_48x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_48x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_80x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_80x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_96x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_96x128.co
+[aiter] LoadKernel: _ZN5aiter43fp8gemm_bf16_blockscale_BpreShuffle_128x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_128x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_48x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_48x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_96x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_96x128.co
+[aiter] LoadKernel: _ZN5aiter43fp8gemm_bf16_blockscale_BpreShuffle_128x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_128x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_32x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_32x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_48x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_48x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_64x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_64x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_80x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_80x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_32x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_32x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_64x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_64x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_80x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_80x128.co
+[aiter] LoadKernel: _ZN5aiter43fp8gemm_bf16_blockscale_BpreShuffle_128x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_128x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_64x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_64x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_80x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_80x128.co
+[aiter] LoadKernel: _ZN5aiter43fp8gemm_bf16_blockscale_BpreShuffle_128x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_128x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_32x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_32x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_64x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_64x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_96x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_96x128.co
+[aiter] LoadKernel: _ZN5aiter43fp8gemm_bf16_blockscale_BpreShuffle_128x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_128x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_48x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_48x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_64x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_64x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_96x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_96x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_80x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_80x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_64x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_64x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_96x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_96x128.co
+[aiter] LoadKernel: _ZN5aiter43fp8gemm_bf16_blockscale_BpreShuffle_128x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_128x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_48x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_48x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_32x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_32x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_48x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_48x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_80x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_80x128.co
+[aiter] LoadKernel: _ZN5aiter43fp8gemm_bf16_blockscale_BpreShuffle_128x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_128x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_32x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_32x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_64x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_64x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_96x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_96x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_80x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_80x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_32x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_32x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_96x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_96x128.co
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_48x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_48x128.co
+/sgl-workspace/aiter/aiter/utility/base_tuner.py:1567: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  self.success = pd.concat(
+/sgl-workspace/aiter/aiter/utility/base_tuner.py:1583: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  resultdf = pd.concat([old_df, update_tunedf], ignore_index=True)
+Waiting for 3021 tasks to complete (no timeout limit)...
+=== Running post-tune benchmark (verification) for batch 1/1 ===
+[aiter] Setting AITER_CONFIG_GEMM_A8W8_BLOCKSCALE_BPRESHUFFLE=/tmp/aiter_compare/GemmA8W8BlockScaleTuner_compare_batch_1_229628.csv for benchmark
+[aiter] [pid=229628 pname=MainProcess] start build [module_gemm_a8w8_blockscale_bpreshuffle] under /sgl-workspace/aiter/aiter/jit/build/module_gemm_a8w8_blockscale_bpreshuffle
+[aiter] Current hipcc not support: -mllvm -amdgpu-coerce-illegal-types=1, skip it.
+[aiter] [pid=229628 pname=MainProcess] [32mfinish build [module_gemm_a8w8_blockscale_bpreshuffle], cost 67.7s [0m
+[aiter] import [module_gemm_a8w8_blockscale_bpreshuffle] under /sgl-workspace/aiter/aiter/jit/module_gemm_a8w8_blockscale_bpreshuffle.so
+[aiter] run_config (1, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] run_config (2, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] run_config (3, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] run_config (4, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] run_config (5, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] run_config (6, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] run_config (7, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] run_config (8, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] run_config (10, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] run_config (12, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] run_config (14, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] run_config (16, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] run_config (18, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] run_config (20, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] run_config (22, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] run_config (24, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] run_config (26, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.5703125, delta details: 2.0% (34204 of 1703936) elements
+[aiter] run_config (28, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.6015625, delta details: 2.2% (41146 of 1835008) elements
+[aiter] run_config (30, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [33mwarning![0m] a and b results are not all close
+[aiter] -->max abs delta:0.55859375, delta details: 2.5% (48506 of 1966080) elements
+[aiter] run_config (32, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] run_config (40, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] run_config (44, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_48x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_48x128.co
+[aiter] run_config (48, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] run_config (52, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] run_config (56, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] run_config (60, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] run_config (64, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_80x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_80x128.co
+[aiter] run_config (72, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] run_config (80, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] LoadKernel: _ZN5aiter42fp8gemm_bf16_blockscale_BpreShuffle_96x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_96x128.co
+[aiter] run_config (88, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] run_config (96, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] LoadKernel: _ZN5aiter43fp8gemm_bf16_blockscale_BpreShuffle_128x128E hsaco: /sgl-workspace/aiter/hsa//gfx950/fp8gemm_blockscale/fp8gemm_bf16_blockscale_BpreShuffle_128x128.co
+[aiter] run_config (104, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] run_config (112, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] run_config (120, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] run_config (128, 65536, 1536)[checkAllclose atol=0.01 rtol=0.01 [32mpassed~[0m]
+[aiter] [pid=229628 pname=MainProcess] start build [module_gemm_a8w8_blockscale_bpreshuffle_cktile] under /sgl-workspace/aiter/aiter/jit/build/module_gemm_a8w8_blockscale_bpreshuffle_cktile

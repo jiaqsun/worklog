@@ -1,0 +1,87 @@
+warmup prefix start ...
+warmup prefix finished
+
+Prefix Ratio: 0.00
+prompt_len: 51200 start eval concurrency throughput
+eval concurrency throughput, prompt_len: 51200:   0%|          | 0/16 [00:00<?, ?it/s]eval concurrency throughput, prompt_len: 51200:   6%|▋         | 1/16 [00:11<02:53, 11.55s/it]eval concurrency throughput, prompt_len: 51200:  12%|█▎        | 2/16 [00:12<01:13,  5.26s/it]eval concurrency throughput, prompt_len: 51200:  56%|█████▋    | 9/16 [00:21<00:12,  1.85s/it]eval concurrency throughput, prompt_len: 51200:  62%|██████▎   | 10/16 [00:22<00:10,  1.68s/it]eval concurrency throughput, prompt_len: 51200: 100%|██████████| 16/16 [00:22<00:00,  1.38s/it]
+prompt_len: 51200, throughput: 37168.55 tokens / s
+save result dict to /home/jiaqsun/worklog/txyun/results/2026-06-23-08-40-06_prefill_throughput_results.json
+save result figure to /home/jiaqsun/worklog/txyun/results/2026-06-23-08-40-06_prefill_throughput.png
+prompt_len: 76800 start eval concurrency throughput
+eval concurrency throughput, prompt_len: 76800:   0%|          | 0/16 [00:00<?, ?it/s]eval concurrency throughput, prompt_len: 76800:   6%|▋         | 1/16 [00:17<04:19, 17.29s/it]eval concurrency throughput, prompt_len: 76800:  12%|█▎        | 2/16 [00:18<01:46,  7.62s/it]eval concurrency throughput, prompt_len: 76800:  56%|█████▋    | 9/16 [00:38<00:25,  3.58s/it]eval concurrency throughput, prompt_len: 76800:  62%|██████▎   | 10/16 [00:38<00:18,  3.12s/it]eval concurrency throughput, prompt_len: 76800: 100%|██████████| 16/16 [00:38<00:00,  2.43s/it]
+prompt_len: 76800, throughput: 31603.86 tokens / s
+save result dict to /home/jiaqsun/worklog/txyun/results/2026-06-23-08-40-06_prefill_throughput_results.json
+save result figure to /home/jiaqsun/worklog/txyun/results/2026-06-23-08-40-06_prefill_throughput.png
+prompt_len: 102300 start eval concurrency throughput
+eval concurrency throughput, prompt_len: 102300:   0%|          | 0/16 [00:00<?, ?it/s]eval concurrency throughput, prompt_len: 102300:   6%|▋         | 1/16 [00:21<05:26, 21.79s/it]eval concurrency throughput, prompt_len: 102300:  12%|█▎        | 2/16 [00:22<02:12,  9.45s/it]eval concurrency throughput, prompt_len: 102300:  56%|█████▋    | 9/16 [00:42<00:26,  3.79s/it]eval concurrency throughput, prompt_len: 102300:  62%|██████▎   | 10/16 [00:43<00:20,  3.34s/it]eval concurrency throughput, prompt_len: 102300: 100%|██████████| 16/16 [00:43<00:00,  2.70s/it]
+prompt_len: 102300, throughput: 37936.58 tokens / s
+save result dict to /home/jiaqsun/worklog/txyun/results/2026-06-23-08-40-06_prefill_throughput_results.json
+save result figure to /home/jiaqsun/worklog/txyun/results/2026-06-23-08-40-06_prefill_throughput.png
+
+Prefix Ratio: 0.20
+prompt_len: 51200 start eval concurrency throughput
+eval concurrency throughput, prompt_len: 51200:   0%|          | 0/16 [00:00<?, ?it/s]eval concurrency throughput, prompt_len: 51200:   6%|▋         | 1/16 [00:11<02:48, 11.24s/it]eval concurrency throughput, prompt_len: 51200:  12%|█▎        | 2/16 [00:12<01:11,  5.11s/it]eval concurrency throughput, prompt_len: 51200:  56%|█████▋    | 9/16 [00:20<00:12,  1.78s/it]eval concurrency throughput, prompt_len: 51200:  62%|██████▎   | 10/16 [00:21<00:09,  1.62s/it]eval concurrency throughput, prompt_len: 51200: 100%|██████████| 16/16 [00:21<00:00,  1.33s/it]
+prompt_len: 51200, throughput: 30861.78 tokens / s
+save result dict to /home/jiaqsun/worklog/txyun/results/2026-06-23-08-40-06_prefill_throughput_results.json
+save result figure to /home/jiaqsun/worklog/txyun/results/2026-06-23-08-40-06_prefill_throughput.png
+prompt_len: 76800 start eval concurrency throughput
+eval concurrency throughput, prompt_len: 76800:   0%|          | 0/16 [00:00<?, ?it/s]eval concurrency throughput, prompt_len: 76800:   6%|▋         | 1/16 [00:16<04:06, 16.47s/it]eval concurrency throughput, prompt_len: 76800:  12%|█▎        | 2/16 [00:17<01:41,  7.26s/it]eval concurrency throughput, prompt_len: 76800:  56%|█████▋    | 9/16 [00:31<00:19,  2.83s/it]eval concurrency throughput, prompt_len: 76800:  62%|██████▎   | 10/16 [00:32<00:14,  2.46s/it]eval concurrency throughput, prompt_len: 76800: 100%|██████████| 16/16 [00:32<00:00,  2.01s/it]
+prompt_len: 76800, throughput: 30587.91 tokens / s
+save result dict to /home/jiaqsun/worklog/txyun/results/2026-06-23-08-40-06_prefill_throughput_results.json
+save result figure to /home/jiaqsun/worklog/txyun/results/2026-06-23-08-40-06_prefill_throughput.png
+prompt_len: 102300 start eval concurrency throughput
+eval concurrency throughput, prompt_len: 102300:   0%|          | 0/16 [00:00<?, ?it/s]eval concurrency throughput, prompt_len: 102300:   6%|▋         | 1/16 [00:21<05:26, 21.76s/it]eval concurrency throughput, prompt_len: 102300:  12%|█▎        | 2/16 [00:22<02:12,  9.44s/it]eval concurrency throughput, prompt_len: 102300:  56%|█████▋    | 9/16 [00:42<00:26,  3.78s/it]eval concurrency throughput, prompt_len: 102300:  62%|██████▎   | 10/16 [00:43<00:19,  3.33s/it]eval concurrency throughput, prompt_len: 102300: 100%|██████████| 16/16 [00:43<00:00,  2.69s/it]
+prompt_len: 102300, throughput: 30425.24 tokens / s
+save result dict to /home/jiaqsun/worklog/txyun/results/2026-06-23-08-40-06_prefill_throughput_results.json
+save result figure to /home/jiaqsun/worklog/txyun/results/2026-06-23-08-40-06_prefill_throughput.png
+
+Prefix Ratio: 0.40
+prompt_len: 51200 start eval concurrency throughput
+eval concurrency throughput, prompt_len: 51200:   0%|          | 0/16 [00:00<?, ?it/s]eval concurrency throughput, prompt_len: 51200:   6%|▋         | 1/16 [00:11<02:48, 11.22s/it]eval concurrency throughput, prompt_len: 51200:  12%|█▎        | 2/16 [00:12<01:11,  5.10s/it]eval concurrency throughput, prompt_len: 51200:  56%|█████▋    | 9/16 [00:20<00:12,  1.78s/it]eval concurrency throughput, prompt_len: 51200:  62%|██████▎   | 10/16 [00:21<00:09,  1.62s/it]eval concurrency throughput, prompt_len: 51200: 100%|██████████| 16/16 [00:21<00:00,  1.33s/it]
+prompt_len: 51200, throughput: 23165.32 tokens / s
+save result dict to /home/jiaqsun/worklog/txyun/results/2026-06-23-08-40-06_prefill_throughput_results.json
+save result figure to /home/jiaqsun/worklog/txyun/results/2026-06-23-08-40-06_prefill_throughput.png
+prompt_len: 76800 start eval concurrency throughput
+eval concurrency throughput, prompt_len: 76800:   0%|          | 0/16 [00:00<?, ?it/s]eval concurrency throughput, prompt_len: 76800:   6%|▋         | 1/16 [00:16<04:07, 16.48s/it]eval concurrency throughput, prompt_len: 76800:  12%|█▎        | 2/16 [00:17<01:41,  7.27s/it]eval concurrency throughput, prompt_len: 76800:  56%|█████▋    | 9/16 [00:31<00:19,  2.82s/it]eval concurrency throughput, prompt_len: 76800:  62%|██████▎   | 10/16 [00:32<00:14,  2.45s/it]eval concurrency throughput, prompt_len: 76800: 100%|██████████| 16/16 [00:32<00:00,  2.01s/it]
+prompt_len: 76800, throughput: 22959.44 tokens / s
+save result dict to /home/jiaqsun/worklog/txyun/results/2026-06-23-08-40-06_prefill_throughput_results.json
+save result figure to /home/jiaqsun/worklog/txyun/results/2026-06-23-08-40-06_prefill_throughput.png
+prompt_len: 102300 start eval concurrency throughput
+eval concurrency throughput, prompt_len: 102300:   0%|          | 0/16 [00:00<?, ?it/s]eval concurrency throughput, prompt_len: 102300:   6%|▋         | 1/16 [00:21<05:27, 21.81s/it]eval concurrency throughput, prompt_len: 102300:  12%|█▎        | 2/16 [00:22<02:12,  9.46s/it]eval concurrency throughput, prompt_len: 102300:  56%|█████▋    | 9/16 [00:42<00:26,  3.79s/it]eval concurrency throughput, prompt_len: 102300:  62%|██████▎   | 10/16 [00:43<00:20,  3.34s/it]eval concurrency throughput, prompt_len: 102300: 100%|██████████| 16/16 [00:43<00:00,  2.70s/it]
+prompt_len: 102300, throughput: 22756.04 tokens / s
+save result dict to /home/jiaqsun/worklog/txyun/results/2026-06-23-08-40-06_prefill_throughput_results.json
+save result figure to /home/jiaqsun/worklog/txyun/results/2026-06-23-08-40-06_prefill_throughput.png
+
+Prefix Ratio: 0.60
+prompt_len: 51200 start eval concurrency throughput
+eval concurrency throughput, prompt_len: 51200:   0%|          | 0/16 [00:00<?, ?it/s]eval concurrency throughput, prompt_len: 51200:   6%|▋         | 1/16 [00:11<02:49, 11.31s/it]eval concurrency throughput, prompt_len: 51200:  12%|█▎        | 2/16 [00:12<01:11,  5.13s/it]eval concurrency throughput, prompt_len: 51200:  56%|█████▋    | 9/16 [00:20<00:12,  1.78s/it]eval concurrency throughput, prompt_len: 51200:  62%|██████▎   | 10/16 [00:21<00:09,  1.62s/it]eval concurrency throughput, prompt_len: 51200: 100%|██████████| 16/16 [00:21<00:00,  1.33s/it]
+prompt_len: 51200, throughput: 15370.48 tokens / s
+save result dict to /home/jiaqsun/worklog/txyun/results/2026-06-23-08-40-06_prefill_throughput_results.json
+save result figure to /home/jiaqsun/worklog/txyun/results/2026-06-23-08-40-06_prefill_throughput.png
+prompt_len: 76800 start eval concurrency throughput
+eval concurrency throughput, prompt_len: 76800:   0%|          | 0/16 [00:00<?, ?it/s]eval concurrency throughput, prompt_len: 76800:   6%|▋         | 1/16 [00:16<04:07, 16.51s/it]eval concurrency throughput, prompt_len: 76800:  12%|█▎        | 2/16 [00:17<01:41,  7.28s/it]eval concurrency throughput, prompt_len: 76800:  56%|█████▋    | 9/16 [00:31<00:19,  2.82s/it]eval concurrency throughput, prompt_len: 76800:  62%|██████▎   | 10/16 [00:32<00:14,  2.46s/it]eval concurrency throughput, prompt_len: 76800: 100%|██████████| 16/16 [00:32<00:00,  2.01s/it]
+prompt_len: 76800, throughput: 15293.19 tokens / s
+save result dict to /home/jiaqsun/worklog/txyun/results/2026-06-23-08-40-06_prefill_throughput_results.json
+save result figure to /home/jiaqsun/worklog/txyun/results/2026-06-23-08-40-06_prefill_throughput.png
+prompt_len: 102300 start eval concurrency throughput
+eval concurrency throughput, prompt_len: 102300:   0%|          | 0/16 [00:00<?, ?it/s]eval concurrency throughput, prompt_len: 102300:   6%|▋         | 1/16 [00:21<05:27, 21.82s/it]eval concurrency throughput, prompt_len: 102300:  12%|█▎        | 2/16 [00:22<02:12,  9.46s/it]eval concurrency throughput, prompt_len: 102300:  56%|█████▋    | 9/16 [00:42<00:26,  3.81s/it]eval concurrency throughput, prompt_len: 102300:  62%|██████▎   | 10/16 [00:43<00:20,  3.35s/it]eval concurrency throughput, prompt_len: 102300: 100%|██████████| 16/16 [00:43<00:00,  2.71s/it]
+prompt_len: 102300, throughput: 15123.20 tokens / s
+save result dict to /home/jiaqsun/worklog/txyun/results/2026-06-23-08-40-06_prefill_throughput_results.json
+save result figure to /home/jiaqsun/worklog/txyun/results/2026-06-23-08-40-06_prefill_throughput.png
+
+Prefix Ratio: 0.80
+prompt_len: 51200 start eval concurrency throughput
+eval concurrency throughput, prompt_len: 51200:   0%|          | 0/16 [00:00<?, ?it/s]eval concurrency throughput, prompt_len: 51200:   6%|▋         | 1/16 [00:11<02:48, 11.24s/it]eval concurrency throughput, prompt_len: 51200:  12%|█▎        | 2/16 [00:12<01:11,  5.11s/it]eval concurrency throughput, prompt_len: 51200:  56%|█████▋    | 9/16 [00:20<00:12,  1.78s/it]eval concurrency throughput, prompt_len: 51200:  62%|██████▎   | 10/16 [00:21<00:09,  1.62s/it]eval concurrency throughput, prompt_len: 51200: 100%|██████████| 16/16 [00:21<00:00,  1.33s/it]
+prompt_len: 51200, throughput: 7712.57 tokens / s
+save result dict to /home/jiaqsun/worklog/txyun/results/2026-06-23-08-40-06_prefill_throughput_results.json
+save result figure to /home/jiaqsun/worklog/txyun/results/2026-06-23-08-40-06_prefill_throughput.png
+prompt_len: 76800 start eval concurrency throughput
+eval concurrency throughput, prompt_len: 76800:   0%|          | 0/16 [00:00<?, ?it/s]eval concurrency throughput, prompt_len: 76800:   6%|▋         | 1/16 [00:16<04:09, 16.64s/it]eval concurrency throughput, prompt_len: 76800:  12%|█▎        | 2/16 [00:17<01:42,  7.33s/it]eval concurrency throughput, prompt_len: 76800:  56%|█████▋    | 9/16 [00:31<00:19,  2.83s/it]eval concurrency throughput, prompt_len: 76800:  62%|██████▎   | 10/16 [00:32<00:14,  2.46s/it]eval concurrency throughput, prompt_len: 76800: 100%|██████████| 16/16 [00:32<00:00,  2.02s/it]
+prompt_len: 76800, throughput: 7610.51 tokens / s
+save result dict to /home/jiaqsun/worklog/txyun/results/2026-06-23-08-40-06_prefill_throughput_results.json
+save result figure to /home/jiaqsun/worklog/txyun/results/2026-06-23-08-40-06_prefill_throughput.png
+prompt_len: 102300 start eval concurrency throughput
+eval concurrency throughput, prompt_len: 102300:   0%|          | 0/16 [00:00<?, ?it/s]eval concurrency throughput, prompt_len: 102300:   6%|▋         | 1/16 [00:21<05:27, 21.81s/it]eval concurrency throughput, prompt_len: 102300:  12%|█▎        | 2/16 [00:22<02:12,  9.46s/it]eval concurrency throughput, prompt_len: 102300:  56%|█████▋    | 9/16 [00:43<00:27,  3.96s/it]eval concurrency throughput, prompt_len: 102300:  62%|██████▎   | 10/16 [00:44<00:20,  3.48s/it]eval concurrency throughput, prompt_len: 102300: 100%|██████████| 16/16 [00:44<00:00,  2.79s/it]
+prompt_len: 102300, throughput: 7346.38 tokens / s
+save result dict to /home/jiaqsun/worklog/txyun/results/2026-06-23-08-40-06_prefill_throughput_results.json
+save result figure to /home/jiaqsun/worklog/txyun/results/2026-06-23-08-40-06_prefill_throughput.png
